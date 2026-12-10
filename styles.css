@@ -203,3 +203,23 @@ body.home-page{background:#fffdfd;color:#190d13;font-family:var(--sans)}
  .glam-newsletter{padding:19px 6%;display:block}.glam-newsletter>div{margin-bottom:13px}.glam-newsletter .eyebrow{font-size:16px}.glam-newsletter form{max-width:100%}.glam-newsletter input{font-size:10px;padding:10px 12px}.glam-newsletter form button{padding:0 13px;font-size:9px}
  .glam-footer{padding:25px 6% 13px}.glam-footer .footer-main{grid-template-columns:1fr 1fr;gap:24px 16px}.glam-footer .footer-brand-col{grid-column:1/-1}.glam-footer .footer-main h4{font-size:9px}.glam-footer .footer-main>div>a:not(.brand){font-size:10px}.glam-footer .footer-bottom{font-size:8px;text-align:center}.footer-flower{font-size:75px}
 }
+
+
+/* Shared Caribbean glamour styling for all shopping and information pages */
+body:not(.home-page){background:#fffdfd}
+body:not(.home-page) .announcement{background:linear-gradient(90deg,#e50080,#f20a91);color:#fff;text-transform:none;letter-spacing:0;font-weight:700}
+body:not(.home-page) .site-header{background:#fff;border-bottom:1px solid #f6dce7}
+body:not(.home-page) .brand-mark{background:transparent;color:var(--pink);border-radius:0;font-weight:800}
+body:not(.home-page) .brand-name{color:var(--pink)}
+body:not(.home-page) .brand-name small{font-family:'Parisienne',cursive;font-size:17px;letter-spacing:0}
+body:not(.home-page) .main-nav a.active,body:not(.home-page) .main-nav a:hover{color:var(--pink)}
+body:not(.home-page) .cart-count{background:var(--pink)}
+body:not(.home-page) .page-hero{background:linear-gradient(110deg,#fff0f2,#ffe2eb);border-bottom:1px solid #f3d1df}
+body:not(.home-page) .page-hero h1 em{color:var(--pink)}
+body:not(.home-page) .button-dark{background:var(--pink);border-radius:30px;color:#fff}
+body:not(.home-page) .button-dark:hover{background:#b90065}
+body:not(.home-page) .product-card button{background:var(--pink);color:#fff;border:0;border-radius:24px}
+body:not(.home-page) .product-card button:hover{background:#b90065}
+body:not(.home-page) .site-footer{background:#111;border-top:3px solid var(--gold)}
+body:not(.home-page) .footer-main h4{color:#fff}
+body:not(.home-page) .footer-bottom{border-color:var(--gold);color:#eee}
