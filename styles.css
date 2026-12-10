@@ -96,3 +96,110 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
  .newsletter{padding:60px 7%;gap:24px}.footer-main{gap:32px 18px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+
+/* TIVA'S CARIBBEAN GLAMOUR ART DIRECTION */
+:root{--pink:#ed0785;--hotpink:#e90082;--blush:#ffe8ed;--cream:#fffdfd;--gold:#d6a02b;--ink:#160e13;--muted:#76666d;--line:#f2dce4}
+body.home-page{background:#fffdfd;color:#190d13;font-family:var(--sans)}
+.home-page .announcement{height:29px;padding:4px 3%;background:linear-gradient(90deg,#e50080,#f20a91);color:#fff;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;letter-spacing:0;text-transform:none;position:relative}
+.announcement-right{position:absolute;right:4%;font-size:10px;letter-spacing:.08em}
+.home-page .site-header{height:80px;padding:0 5.5%;background:#fff;box-shadow:0 2px 12px #5a17200d;border-bottom:0;position:sticky;top:0}
+.home-page .brand{min-width:190px;gap:8px}
+.home-page .brand-mark{width:43px;height:43px;border-radius:0;background:transparent;color:var(--pink);font-size:39px;font-weight:800}
+.home-page .brand-name{font:800 24px var(--sans);color:#e50080;letter-spacing:-.07em}
+.home-page .brand-name small{font:italic 20px 'Parisienne',cursive;letter-spacing:0;margin-top:-3px;color:#160e13}
+.home-page .main-nav{gap:25px}
+.home-page .main-nav a{font-size:11px;font-weight:700;letter-spacing:0;text-transform:uppercase}
+.home-page .main-nav a.active,.home-page .main-nav a:hover{color:var(--pink);text-decoration:underline;text-underline-offset:9px}
+.home-page .header-actions{gap:21px;font-size:25px;color:#160e13}
+.home-page .bag-link{font-size:23px;position:relative}
+.home-page .cart-count{position:absolute;top:-8px;right:-10px;background:var(--pink);font-size:10px;padding:3px 6px}
+.home-page .menu-toggle{color:#160e13}
+.glam-hero{display:grid;grid-template-columns:1fr 1fr;min-height:405px;background:#ffe8e4;overflow:hidden;position:relative}
+.glam-hero-copy{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:46px 4% 38px;background:radial-gradient(ellipse at 30% 48%,#fff8f4 0,#ffe8e4 67%,#fbd5d3 100%)}
+.glam-hero-copy .eyebrow{font-size:9px;letter-spacing:.2em;color:#9b4a52;margin-bottom:17px}
+.glam-hero h1{font:800 clamp(30px,3.4vw,49px)/1.12 var(--serif);letter-spacing:-.035em;margin:0 0 13px;color:#130d10}
+.glam-hero h1 em{font-style:normal;color:var(--pink);white-space:nowrap}
+.crown-rule{width:min(78%,420px);display:flex;align-items:center;gap:12px;color:var(--gold);margin:0 auto 4px}
+.crown-rule span{height:1px;background:var(--gold);flex:1}
+.crown-rule b{font-size:29px;line-height:1}
+.hero-script{font:italic 24px/1.2 var(--serif);margin:2px 0 19px;color:#1c1016}
+.glam-button{background:linear-gradient(100deg,#e60080,#f00a91);color:white;border:0;border-radius:40px;padding:12px 29px;min-width:194px;justify-content:center;font-size:12px;letter-spacing:0;box-shadow:0 5px 14px #e5008020}
+.glam-button:hover{background:#b90065;color:#fff}
+.glam-button b{font-size:24px;line-height:12px;margin-left:5px}
+.hero-dots{display:flex;gap:10px;margin-top:43px;align-self:flex-start;margin-left:5%}
+.hero-dots i{width:13px;height:13px;border-radius:50%;background:#fff;display:block}
+.hero-dots i.selected{background:var(--pink)}
+.glam-hero-image{position:relative;min-height:405px;overflow:hidden;background:#f8d8d0}
+.glam-hero-image>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%;filter:saturate(1.12)}
+.hero-brand-plaque{position:absolute;right:5%;top:8%;width:155px;text-align:center;color:#a77a23;text-shadow:0 1px 2px #fff9;display:flex;flex-direction:column;line-height:1}
+.hero-brand-plaque span{font-size:34px}
+.hero-brand-plaque b{font:700 29px var(--serif)}
+.hero-brand-plaque small{font:700 17px var(--serif);letter-spacing:.08em}
+.collection-section{padding:8px 2.7% 10px;background:#fff}
+.ornament-heading{display:flex;align-items:center;justify-content:center;gap:13px;margin:0 auto 6px;max-width:88%}
+.ornament-heading>span{height:1px;background:var(--gold);flex:1}
+.ornament-heading>div{text-align:center;min-width:210px}
+.ornament-heading b{display:block;color:var(--gold);font-size:26px;line-height:22px}
+.ornament-heading h2{font:700 clamp(22px,2.5vw,30px)/1.15 var(--serif);letter-spacing:.07em;margin:0;color:#26121a}
+.glam-category-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+.glam-category{height:260px;position:relative;overflow:hidden;background:#f9e6e4;display:block}
+.glam-category img{width:100%;height:100%;object-fit:cover;object-position:center 22%;transition:transform .55s}
+.glam-category:hover img{transform:scale(1.04)}
+.glam-category b{position:absolute;bottom:0;left:0;right:0;background:var(--pink);color:#fff;text-align:center;font-size:14px;font-weight:800;padding:8px 4px;line-height:1.2}
+.new-arrivals-section{padding:0 2.7% 13px;background:#fff}
+.new-arrivals-section .ornament-heading{margin-bottom:6px}
+.home-page .product-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.home-page .product-card{border:1px solid #f5e8eb;border-radius:3px;overflow:hidden;text-align:center;background:#fff}
+.home-page .product-card img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center 20%;background:#fae9e8}
+.home-page .product-card .product-meta{padding:6px 8px 0}
+.home-page .product-card h3{font:700 12px var(--sans);margin:0 0 3px;color:#211219}
+.home-page .product-card p:not(.product-price){display:none}
+.home-page .product-card .product-price{font-size:13px!important;font-weight:800!important;margin:0!important}
+.home-page .product-card button{margin:5px 0 8px;background:var(--pink);border:0;color:#fff;border-radius:30px;padding:6px 17px;font-size:9px;font-weight:800;letter-spacing:0}
+.home-page .product-card button:hover{background:#b80066;color:#fff}
+.catalogue-note{text-align:center;font-size:9px;color:#9a858d;margin:4px 0 0}
+.instagram-ribbon{min-height:80px;display:flex;align-items:center;justify-content:center;gap:16px;padding:10px 3%;background:linear-gradient(90deg,#ffd9e3,#fff0f1,#ffdce5);position:relative;overflow:hidden}
+.hibiscus{position:absolute;left:-8px;bottom:-29px;font-size:105px;line-height:1;color:#ef6e9f;opacity:.65}
+.instagram-icon{font-size:36px;color:#c13584}
+.instagram-script{font:italic 26px 'Parisienne',cursive;color:#171015}
+.instagram-ribbon>b{color:var(--pink);font-size:13px}
+.instagram-ribbon>i{height:42px;width:1px;background:var(--pink);margin:0 3px}
+.instagram-ribbon .glam-button{min-width:135px;padding:10px 18px}
+.instagram-thumbs{display:flex;gap:4px;height:62px;overflow:hidden}
+.instagram-thumbs img{width:55px;height:62px;object-fit:cover}
+.glam-newsletter{background:#111;color:#fff;border-bottom:3px solid var(--gold);padding:15px 7%;display:flex;justify-content:space-between;align-items:center;gap:24px}
+.glam-newsletter>div{text-align:center;flex:1}
+.glam-newsletter .eyebrow{color:#fff;font:700 17px var(--serif);letter-spacing:.05em;margin:0 0 3px}
+.glam-newsletter>div>p:last-child{font-size:11px;margin:0;color:#f1e8ed}
+.glam-newsletter form{display:grid;grid-template-columns:minmax(170px,1fr) auto;gap:6px;max-width:450px;flex:1}
+.glam-newsletter input{border:0;border-radius:22px;background:#fff;padding:11px 16px;font-size:11px;min-width:0}
+.glam-newsletter form button{border:0;border-radius:22px;background:linear-gradient(90deg,#d99b1d,#f4bf39);padding:0 22px;font-size:10px;font-weight:800;color:#21150b}
+.glam-newsletter small{grid-column:1/-1;color:#c8b8c0;font-size:9px}
+.glam-footer{position:relative;background:#111;color:#fff;padding:27px 5% 13px;border-top:0;overflow:hidden}
+.glam-footer .footer-main{grid-template-columns:1.5fr 1fr 1.2fr 1fr 1.2fr;gap:22px;padding-bottom:22px;border-bottom:1px solid var(--gold)}
+.glam-footer .brand-mark{color:var(--pink)}
+.glam-footer .brand-name{color:var(--pink);font-size:24px}
+.glam-footer .brand-name small{color:#fff}
+.glam-footer .footer-main p{font:italic 13px var(--serif);color:#f6dce6}
+.glam-footer .footer-main h4{color:#fff;font-size:10px;letter-spacing:.06em;margin:4px 0 9px}
+.glam-footer .footer-main>div:not(:first-child){gap:7px}
+.glam-footer .footer-main>div>a:not(.brand){font-size:10px;color:#eee5e9}
+.social-links{display:flex;gap:19px;font-size:26px}
+.social-links a{color:#fff}
+.glam-footer .footer-bottom{border:0;padding-top:12px;color:#eee5e9;justify-content:center;font-size:9px}
+.footer-flower{position:absolute;right:-13px;bottom:-35px;font-size:100px;color:#f36b9d;opacity:.7;pointer-events:none}
+.home-page a:focus-visible,.home-page button:focus-visible,.home-page input:focus-visible{outline:2px solid #b90065;outline-offset:3px}
+@media(max-width:900px){.home-page .main-nav{gap:12px}.home-page .main-nav a{font-size:9px}.glam-hero h1{font-size:clamp(27px,3.5vw,38px)}.glam-category{height:220px}.glam-footer .footer-main{grid-template-columns:repeat(3,1fr)}.instagram-thumbs{display:none}}
+@media(max-width:650px){
+ .home-page .announcement{height:auto;min-height:30px;padding:6px 5%;font-size:9px}.announcement-right{display:none}
+ .home-page .site-header{height:67px;padding:0 4%}.home-page .brand{min-width:0}.home-page .brand-mark{font-size:31px;width:32px}.home-page .brand-name{font-size:19px}.home-page .brand-name small{font-size:16px}
+ .home-page .main-nav{top:67px;padding:18px 7%;gap:17px}.home-page .main-nav a{font-size:11px}.home-page .header-actions{gap:13px;margin-right:13px;font-size:21px}
+ .glam-hero{grid-template-columns:1fr}.glam-hero-copy{padding:37px 5% 20px;order:1}.glam-hero h1{font-size:clamp(27px,7.3vw,38px)}.hero-script{font-size:21px}.glam-hero-image{order:0;min-height:310px}.hero-brand-plaque{top:7%;right:3%;transform:scale(.8);transform-origin:top right}.hero-dots{margin:23px 0 0;align-self:center}
+ .collection-section{padding:10px 3% 8px}.ornament-heading{max-width:100%;gap:7px}.ornament-heading>div{min-width:175px}.ornament-heading h2{font-size:19px}.ornament-heading b{font-size:22px}
+ .glam-category-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.glam-category{height:220px}.glam-category b{font-size:12px;padding:7px 2px}
+ .new-arrivals-section{padding:2px 3% 12px}.home-page .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.home-page .product-card img{aspect-ratio:1/1}.home-page .product-card h3{font-size:11px}.home-page .product-card .product-price{font-size:12px!important}
+ .instagram-ribbon{flex-wrap:wrap;gap:8px 11px;padding:13px 4%;min-height:110px}.instagram-script{font-size:22px}.instagram-ribbon>b{font-size:11px}.instagram-ribbon>i{height:28px}.instagram-ribbon .glam-button{min-width:112px;padding:8px 13px}.hibiscus{font-size:75px}
+ .glam-newsletter{padding:19px 6%;display:block}.glam-newsletter>div{margin-bottom:13px}.glam-newsletter .eyebrow{font-size:16px}.glam-newsletter form{max-width:100%}.glam-newsletter input{font-size:10px;padding:10px 12px}.glam-newsletter form button{padding:0 13px;font-size:9px}
+ .glam-footer{padding:25px 6% 13px}.glam-footer .footer-main{grid-template-columns:1fr 1fr;gap:24px 16px}.glam-footer .footer-brand-col{grid-column:1/-1}.glam-footer .footer-main h4{font-size:9px}.glam-footer .footer-main>div>a:not(.brand){font-size:10px}.glam-footer .footer-bottom{font-size:8px;text-align:center}.footer-flower{font-size:75px}
+}
