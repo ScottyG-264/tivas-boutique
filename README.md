@@ -14,7 +14,7 @@ A Caribbean-inspired fashion storefront for Tiva's Boutique, built as a lightwei
 
 ## Current implementation
 - Responsive static HTML/CSS/JavaScript; no build step or framework required.
-- Refined editorial homepage with warm neutral surfaces, restrained rose accents, fashion-led image layouts and reduced-motion support.
+- Caribbean glamour homepage direction based on the supplied reference: vivid hot pink, blush pink, white, black and gold; crown ornaments; bold fashion campaign layout; four collection tiles; new-arrival cards; Instagram ribbon; and black-and-gold footer. Responsive layouts and reduced-motion support are included.
 - Sample product cards, category selection, search, sorting and a localStorage shopping bag.
 - Checkout and contact forms explicitly identify themselves as previews and do not submit real orders or payments.
 
@@ -31,7 +31,7 @@ This repository is currently a **front-end prototype**, not a production commerc
 The admin page is an unprotected design concept. Do not enter customer or business-sensitive information there, and do not treat it as a live management system.
 
 ## Brand and content notes
-The current wordmark is a temporary text mark. Replace it with the boutique's approved logo when supplied. Current fashion images are remote editorial placeholders and do not represent actual inventory. Replace them with Tiva-approved, properly licensed product and campaign photography before commercial launch. Demonstration products and prices in `app.js` must also be replaced with verified stock information.
+The current wordmark is a styled text treatment, not the original approved logo artwork. Fashion images are editorial placeholders and do not represent actual inventory. Replace them with Tiva-approved campaign and product photography before commercial launch. The four homepage sample prices are visual placeholders, not verified live prices or stock. Demonstration products and prices in `app.js` must also be replaced with verified stock information.
 
 ## Next development stages
 1. Confirm and install the boutique's approved logo and campaign imagery.
