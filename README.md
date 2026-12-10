@@ -1,27 +1,45 @@
-# Tiva's Boutique — storefront prototype
+# Tiva's Boutique
 
-A premium Caribbean-inspired fashion storefront concept using the boutique's supplied visual direction: magenta, black and yellow identity, blush pink and champagne-gold supporting palette, and Caribbean representation.
+A Caribbean-inspired fashion storefront for Tiva's Boutique, built as a lightweight static site and hosted from the existing GitHub repository.
 
 ## Pages
-- `index.html` — homepage
-- `shop.html` — product catalogue with category filter, search and sorting
-- `product.html` — product detail page (query string `?id=t001`)
-- `cart.html` — local demo shopping bag
-- `checkout.html` — checkout form preview
+- `index.html` — editorial storefront homepage
+- `shop.html` — sample catalogue with category filter, search and sorting
+- `product.html` — sample product detail page
+- `cart.html` — browser-based demonstration shopping bag
+- `checkout.html` — non-transactional checkout preview
 - `account.html` — customer account UI placeholder
-- `admin.html` — owner dashboard UI concept
-- `about.html`, `contact.html`, `shipping.html`, `returns.html`, `privacy.html` — content page drafts
+- `admin.html` — dashboard concept only; not secured
+- `about.html`, `contact.html`, `shipping.html`, `returns.html`, `privacy.html` — content drafts
 
-## Preview
-Open `index.html` in a browser or serve this directory using a static web server.
+## Current implementation
+- Responsive static HTML/CSS/JavaScript; no build step or framework required.
+- Refined editorial homepage with warm neutral surfaces, restrained rose accents, fashion-led image layouts and reduced-motion support.
+- Sample product cards, category selection, search, sorting and a localStorage shopping bag.
+- Checkout and contact forms explicitly identify themselves as previews and do not submit real orders or payments.
 
-## Current functionality
-The product catalogue is sample data in `app.js`. The demo cart uses browser localStorage. Category selection, search, sorting, add-to-cart, quantity changes and remove-from-cart are front-end interactions.
+## Important production limitations
+This repository is currently a **front-end prototype**, not a production commerce platform. It does not yet include:
+- Google Drive inventory synchronisation or a product database.
+- Secure server-side price, stock or order validation.
+- Real order submission, order confirmation or customer notifications.
+- Payment processing, bank-transfer verification or private receipt storage.
+- Configured delivery fees or a verified delivery network.
+- Secure customer or administrator authentication.
+- A working newsletter/email service.
 
-## Not production-ready
-No backend, database, real inventory, secure customer authentication, order processing, payment gateway, shipping-rate calculation, email delivery, newsletter service, or protected administrator access is connected. Checkout and contact forms explicitly display preview notices and do not transmit information. The admin page is a non-secured design prototype and must not be treated as a live admin system.
+The admin page is an unprotected design concept. Do not enter customer or business-sensitive information there, and do not treat it as a live management system.
 
-Before launch, replace all demo products/images/prices with boutique-approved material; obtain approval for brand assets and image rights; configure hosting/domain; choose a Jamaica-eligible payment provider; implement server-side order, stock, delivery and COD workflows; secure admin/customer accounts; confirm shipping, returns and privacy policies; and test the full order lifecycle.
+## Brand and content notes
+The current wordmark is a temporary text mark. Replace it with the boutique's approved logo when supplied. Current fashion images are remote editorial placeholders and do not represent actual inventory. Replace them with Tiva-approved, properly licensed product and campaign photography before commercial launch. Demonstration products and prices in `app.js` must also be replaced with verified stock information.
 
-## Brand asset note
-The visual identity is represented with a temporary text mark. Add the boutique's supplied original logo file and replace the text mark when the owner provides a high-resolution approved asset. Fashion imagery currently uses remote Unsplash placeholder photographs and does not represent actual Tiva's inventory or guaranteed Caribbean model casting.
+## Next development stages
+1. Confirm and install the boutique's approved logo and campaign imagery.
+2. Connect a secure backend and structured product/order store.
+3. Implement Google Drive folder and filename synchronisation with safe validation and image processing.
+4. Build secure owner authentication and order management.
+5. Implement checkout, verified delivery rules, bank-transfer workflow and WhatsApp order handoff.
+6. Add private receipt storage, privacy controls and audit logs.
+7. Test the full shopping/order lifecycle, accessibility, mobile performance and security before commercial launch.
+
+Keep credentials and private customer data out of this public repository. Use hosting-provider secrets and least-privilege service accounts for future integrations.
